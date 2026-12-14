@@ -1,3 +1,5 @@
+> Moved to [piggygang/applications](https://github.com/piggygang/applications) → [`apps/explorer`](https://github.com/piggygang/applications/tree/main/apps/explorer)
+
 # piggygang-explorer
 
 Public explorer for the Piggy collections — global smart search (name, number,
